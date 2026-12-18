@@ -1,0 +1,11 @@
+# Kaggle data (download it yourself, see README)
+data/
+
+# Notebook output
+rf_predictions.csv
+
+# OS and tool clutter
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
